@@ -1,0 +1,14 @@
+.navbar {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0.85rem 2rem; background: #fff; box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  position: sticky; top: 0; z-index: 100;
+}
+.nav-logo { font-size: 1.3rem; font-weight: 700; color: #e07b54; text-decoration: none; }
+.nav-links { display: flex; align-items: center; gap: 1.25rem; }
+.nav-links a { text-decoration: none; color: #555; font-size: 0.95rem; transition: color 0.2s; }
+.nav-links a:hover { color: #e07b54; }
+.nav-register { background: #e07b54; color: #fff !important; padding: 0.4rem 0.9rem; border-radius: 20px; }
+.nav-register:hover { background: #c9663e; }
+.nav-btn { background: transparent; border: 1px solid #e07b54; color: #e07b54; padding: 0.35rem 0.85rem;
+  border-radius: 20px; cursor: pointer; font-size: 0.9rem; transition: all 0.2s; }
+.nav-btn:hover { background: #e07b54; color: #fff; }

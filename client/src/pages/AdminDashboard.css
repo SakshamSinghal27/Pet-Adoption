@@ -1,0 +1,51 @@
+.admin-page { max-width: 900px; margin: 2rem auto; padding: 0 1.5rem; }
+.admin-page h1 { margin-bottom: 1.25rem; }
+
+.admin-tabs { display: flex; gap: 0.5rem; margin-bottom: 1.5rem; border-bottom: 2px solid #eee; padding-bottom: 0; }
+.tab-btn { background: none; border: none; padding: 0.6rem 1.2rem; font-size: 0.95rem;
+  cursor: pointer; color: #888; border-bottom: 2px solid transparent; margin-bottom: -2px; }
+.tab-btn.active { color: #e07b54; border-bottom-color: #e07b54; font-weight: 600; }
+
+.admin-filter-bar { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1rem; flex-wrap: wrap; color: #666; font-size: 0.9rem; }
+.filter-chip { padding: 0.3rem 0.8rem; border: 1px solid #ddd; border-radius: 20px;
+  background: #fff; cursor: pointer; font-size: 0.85rem; transition: all 0.2s; }
+.filter-chip.active { background: #e07b54; color: #fff; border-color: #e07b54; }
+
+.admin-requests { display: flex; flex-direction: column; gap: 1rem; }
+.admin-req-card { background: #fff; border-radius: 12px; padding: 1.25rem;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.07); }
+.req-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.5rem; }
+.req-top h3 { margin: 0 0 0.25rem; }
+.req-species { color: #888; font-weight: 400; font-size: 0.9rem; }
+.req-adopter { margin: 0.1rem 0; color: #666; font-size: 0.88rem; }
+.req-note { color: #555; font-size: 0.88rem; margin: 0.4rem 0; }
+.req-date { color: #aaa; font-size: 0.8rem; margin: 0.3rem 0; }
+.req-review { color: #888; font-size: 0.85rem; font-style: italic; margin-top: 0.4rem; }
+
+.badge { padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.8rem; font-weight: 600; white-space: nowrap; }
+.badge-pending { background: #fff8e1; color: #d29922; }
+.badge-approved { background: #eafbee; color: #2ea043; }
+.badge-rejected { background: #fff0f0; color: #f85149; }
+
+.req-actions { display: flex; gap: 0.6rem; margin-top: 0.75rem; }
+.action-btn { padding: 0.4rem 1rem; border: none; border-radius: 8px; cursor: pointer; font-size: 0.88rem; font-weight: 500; }
+.action-btn.approve { background: #eafbee; color: #2ea043; }
+.action-btn.approve:hover { background: #2ea043; color: #fff; }
+.action-btn.reject { background: #fff0f0; color: #f85149; }
+.action-btn.reject:hover { background: #f85149; color: #fff; }
+
+.add-pet-form { background: #fff; border-radius: 16px; padding: 2rem; box-shadow: 0 1px 8px rgba(0,0,0,0.07); }
+.add-pet-form h2 { margin-bottom: 1.25rem; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; margin-bottom: 0.8rem; }
+@media (max-width: 500px) { .form-grid { grid-template-columns: 1fr; } }
+.form-inp { width: 100%; padding: 0.65rem 0.9rem; border: 1px solid #ddd; border-radius: 8px;
+  font-size: 0.9rem; font-family: inherit; outline: none; background: #faf7f4; }
+.form-inp:focus { border-color: #e07b54; }
+.form-inp.textarea { resize: vertical; }
+.submit-pet-btn { margin-top: 0.75rem; padding: 0.75rem 2rem; background: #e07b54; color: #fff;
+  border: none; border-radius: 8px; font-size: 1rem; cursor: pointer; }
+.submit-pet-btn:hover { background: #c9663e; }
+.pet-msg { padding: 0.65rem 1rem; border-radius: 8px; margin-bottom: 1rem; font-size: 0.9rem; }
+.pet-msg.success { background: #eafbee; color: #2ea043; }
+.pet-msg.error { background: #fff0f0; color: #f85149; }
+.center-msg { text-align: center; color: #888; padding: 2rem; }
